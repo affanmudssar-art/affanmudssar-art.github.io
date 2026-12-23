@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>crypt AI - English and Urdu AI Assistant</title>
+<meta name="description" content="crypt AI is a friendly AI assistant that understands English and Urdu. Ask questions, share photos and get help with study and coding.">
+<!-- Google Search Console wala meta tag yahan paste karein -->
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#07070b;color:#f3f0f8;text-align:center;line-height:1.6}
+main{max-width:600px;margin:auto;padding:48px 20px}
+h1{color:#c084fc;font-size:2.5rem;margin:0}
+a{display:inline-block;margin:20px 0;padding:14px 28px;background:#9333ea;color:#fff;border-radius:10px;text-decoration:none;font-weight:bold}
+small{color:#a89fbc}
+</style>
+</head>
+<body>
+<main>
+<h1>crypt AI</h1>
+<p><em>Powered by Crypt Engine</em></p>
+<p>A friendly AI assistant that understands English and Urdu. Ask questions, share photos and videos, and get help with study and coding.</p>
+<p>Ek dostana AI assistant jo English aur Urdu samajhta hai. Sawal poocho, tasveer bhejo, aur padhai aur coding mein madad lo.</p>
+<a href="https://crypt-ai-56rdblaqnd9oipnwtt2evr.streamlit.app">Open crypt AI</a>
+<p><small>Crypt Engine uses AI models from Google Gemini and Groq. AI can make mistakes. Chats are saved and sent to AI services, so do not share private information.</small></p>
+</main>
+</body>
+</html>
